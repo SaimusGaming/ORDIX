@@ -1,13 +1,11 @@
 {
-  "version": "1.0.5",
-  "download_url": "https://github.com/SaimusGaming/SAIMUS-APP-FLOW/releases/download/v1.0.5/SAIMUS.APP.FLOW.exe",
-  "sha256": "DF6F4C67CEF1C79D1CD21D7B083CD6137D8E972F8F6B149A8B64263E08F8BED0",
+  "version": "1.0.6",
+  "download_url": "https://github.com/SaimusGaming/SAIMUS-APP-FLOW/releases/download/v1.0.6/ORDIX.exe",
+  "sha256": "69078ced6c2d3228aaaef1e501ceade65eaab6bd4f31b58104a0203bff655b20",
   "changelog": [
-    "Menú contextual con Editar y Eliminar al pulsar el botón derecho sobre un encargo.",
-    "Selección múltiple manteniendo ALT y contador dinámico en el botón Eliminar.",
-    "Borrado múltiple protegido para carpetas compartidas entre varios ordenadores.",
-    "Historial de fecha, estado y descripción disponible desde Editar encargo.",
-    "El formulario permanece inmóvil al abrir el historial y el panel dispone de desplazamiento independiente.",
-    "Migración automática de los encargos existentes sin perder datos."
+    "Nueva marca ORDIX e icono.",
+    "Nombre de empresa editable por administradores; Óptica Orbera pasa a Zeppelin.",
+    "Encargo Simple y Completo con vista previa e historial cronológico.",
+    "Acceso online por empresa, importación inicial y permisos."
   ]
 }
