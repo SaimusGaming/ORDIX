@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "download_url": "https://github.com/SaimusGaming/SAIMUS-APP-FLOW/releases/download/v1.0.6/ORDIX.exe",
-  "sha256": "69078ced6c2d3228aaaef1e501ceade65eaab6bd4f31b58104a0203bff655b20",
+  "version": "1.0.8",
+  "download_url": "https://github.com/SaimusGaming/ORDIX/releases/download/v1.0.8/ORDIX.exe",
+  "sha256": "b244200d87010cd26886e57868abd293ace41f24f707810ba8356a371122da96",
   "changelog": [
-    "Nueva marca ORDIX e icono.",
-    "Nombre de empresa editable por administradores; Óptica Orbera pasa a Zeppelin.",
-    "Encargo Simple y Completo con vista previa e historial cronológico.",
-    "Acceso online por empresa, importación inicial y permisos."
+    "Corregidos los bloqueos al guardar encargos y mejorada la recuperación de sesión sin perder borradores.",
+    "Mejorados los controles de ventana y la gestión de conexiones y cuentas.",
+    "Tipos y estados de encargo personalizables sin perder el historial.",
+    "Impresión mejorada: Simple en medio A4 y Completo en A4 con historial paginado."
   ]
 }
