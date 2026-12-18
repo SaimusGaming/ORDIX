@@ -1,11 +1,14 @@
 {
-  "version": "1.0.8",
-  "download_url": "https://github.com/SaimusGaming/ORDIX/releases/download/v1.0.8/ORDIX.exe",
-  "sha256": "b244200d87010cd26886e57868abd293ace41f24f707810ba8356a371122da96",
+  "version": "1.0.9",
+  "download_url": "https://github.com/SaimusGaming/SAIMUS-APP-FLOW/releases/download/v1.0.9/ORDIX.exe",
+  "sha256": "abc22e323b72b56903d9cb172bced6ccfed6d16d32c5a0b2ddb7a15f00555f4e",
   "changelog": [
-    "Corregidos los bloqueos al guardar encargos y mejorada la recuperación de sesión sin perder borradores.",
-    "Mejorados los controles de ventana y la gestión de conexiones y cuentas.",
-    "Tipos y estados de encargo personalizables sin perder el historial.",
-    "Impresión mejorada: Simple en medio A4 y Completo en A4 con historial paginado."
+    "Nueva ventana de impresión en español con vista previa, selección de impresora, copias, zoom y exportación PDF.",
+    "Impresión simple en papel A4 vertical, ocupando la mitad superior; impresión completa con todo el historial.",
+    "Autor y fecha/hora de los nuevos cambios en el historial y la impresión completa.",
+    "Copias automáticas diarias de todas las empresas, con conservación de 30 días.",
+    "Editar encargo sin barra negra, con esquinas redondeadas, X integrada, contorno fino y sombra suave.",
+    "El icono de impresora y los campos permanecen fijos al desplegar el historial.",
+    "Mejorado el cierre y la liberación de recursos del editor."
   ]
 }
